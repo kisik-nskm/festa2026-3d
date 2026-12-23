@@ -1,0 +1,5 @@
+__pycache__/
+_site/
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
