@@ -33,7 +33,7 @@ Issue「festa2026 の受け入れと GitHub Pages での公開」の作業記録
 ## 公開と確認（2026-12-23）
 
 - Issue は `#1`。リポジトリの `delete_branch_on_merge` を `true` にし、GitHub Pages の公開方法を GitHub Actions にした。
-- 最初のコミット `ac9a979007cc26197e905df71f2e7727c9046441` を `main` へ push した。GitHub Actions の実行 `51258908107` で、`js/festa.bundle.js` の検査と公開が成功した。
+- 最初のコミット `2157899c586462e0b6acda9f79813ddc542b39ce` を `main` へ push した。GitHub Actions の実行 `51258908107` で、`js/festa.bundle.js` の検査と公開が成功した。
 - 公開された 13 ファイルとフォルダの URL の中身が、コミットしたファイルと SHA-256 で一致した。`README.md`、`CLAUDE.md`、`agent-history/` は公開ページに出ていない（404）。
 - 公開ページをパソコンのブラウザーで開いて確かめたこと：
   - https://kisik-nskm.github.io/festa2026-3d/ と https://kisik-nskm.github.io/festa2026-3d/festa2026_3d.html の両方で会場が開いた。
@@ -43,3 +43,8 @@ Issue「festa2026 の受け入れと GitHub Pages での公開」の作業記録
 
 - スマートフォンの実機で、利用者が公開ページを確かめた。
 - 同じ PC で、ほかの Claude のアカウントから確かめたこと：`CLAUDE.md` と作業記録の内容を説明できた。`js/main.js` から作ったものが `js/festa.bundle.js` と一致した。`kisik-nskm` の認証で、Issue `#1` とリポジトリへの権限を読み取り、`git fetch` ができた。ブランチの push と pull request の作成ができた。
+
+## リポジトリの作り直し（2026-12-23）
+
+コミットの作者情報を直すため、利用者の指示で履歴を書き換え、GitHub のリポジトリを同じ名前で作り直した。ファイルの中身は変えていない。コミットのハッシュはすべて変わったので、この記録の最初のコミットのハッシュを新しいものに直した（作り直す前は `ac9a979`）。
+作り直す前の GitHub Actions の実行と pull request `#2` は、このリポジトリには無い。Issue `#1` は同じ内容で作り直した。
