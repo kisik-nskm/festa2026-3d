@@ -42,4 +42,4 @@ Issue「festa2026 の受け入れと GitHub Pages での公開」の作業記録
   - コンソールにエラーなし。
 
 - スマートフォンの実機で、利用者が公開ページを確かめた。
-- 同じ PC で、ほかの Claude のアカウントから確かめたこと：`CLAUDE.md` と作業記録の内容を説明できた。`js/main.js` から作ったものが `js/festa.bundle.js` と一致した。`kisik-nskm` の認証で、Issue `#1` とリポジトリへの権限を読み取り、`git fetch` ができた。
+- 同じ PC で、ほかの Claude のアカウントから確かめたこと：`CLAUDE.md` と作業記録の内容を説明できた。`js/main.js` から作ったものが `js/festa.bundle.js` と一致した。`kisik-nskm` の認証で、Issue `#1` とリポジトリへの権限を読み取り、`git fetch` ができた。ブランチの push と pull request の作成ができた。
